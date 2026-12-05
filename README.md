@@ -1,5 +1,5 @@
 # Undergraduate_Thesis
-My repo for my undergraduate thesis at THU. I propose a self-localization strategy for sensor networks based on MDS initialization，Adam optimization and ICP aligning. It works well for both static and dynamic networks in simulations. 
+Repo for my undergraduate thesis at THU. I proposed a self-localization strategy for sensor networks based on MDS initialization, Adam optimization, and ICP aligning. It works well for both static and dynamic networks in simulations. 
 
 ## Static network localization
 
